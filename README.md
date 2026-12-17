@@ -2,4 +2,4 @@
 i like chess
 
 
-gemini api key:AQ.Ab8RN6I6KHjZ2sJMkun7zb9fqoL2IpPqqvkb2hRYKHtu9qXzMw
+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
